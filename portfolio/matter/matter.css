@@ -20,7 +20,7 @@
 }
 
 .matter-wrap { width: min(1160px, calc(100% - 64px)); margin: 0 auto; }
-.matter-hero-copy, .matter-hero-visual, .matter-section-body { min-width: 0; }
+.matter-hero-copy, .matter-section-body { min-width: 0; }
 
 .matter-header {
   position: sticky;
@@ -47,8 +47,19 @@
 .matter-nav-links a:hover, .matter-footer a:hover { color: var(--matter-purple); }
 .matter-nav-links a:last-child { color: var(--matter-purple); }
 
+.matter-film { min-height: calc(100svh - 72px); padding: 31px 0 37px; color: #fff; background: #21193e; }
+.matter-film-meta { display: flex; justify-content: space-between; gap: 20px; color: #cfc2ef; font-size: 10px; font-weight: 800; letter-spacing: .16em; }
+.matter-film-frame { max-width: 1160px; margin: 19px auto 0; overflow: hidden; border: 1px solid rgba(255,255,255,.14); border-radius: 18px; background: #121029; box-shadow: 0 25px 60px rgba(0,0,0,.25); }
+.matter-film-video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #121029; }
+.matter-film-tail { margin-top: 21px; display: flex; align-items: end; justify-content: space-between; gap: 25px; }
+.matter-film-tail > div > span { color: #b9a6ef; font-size: 10px; font-weight: 800; letter-spacing: .14em; }
+.matter-film-tail p { margin: 8px 0 0; font-size: 25px; font-weight: 730; letter-spacing: -.04em; }
+.matter-film-tail a { padding-bottom: 3px; border-bottom: 1px solid #a995e5; color: #d9cdf9; font-size: 13px; font-weight: 650; }
+.matter-film-tail a:hover { color: #fff; }
+
 .matter-hero {
   overflow: hidden;
+  scroll-margin-top: 72px;
   background:
     radial-gradient(circle at 87% 20%, rgba(160, 122, 255, .45), transparent 34%),
     radial-gradient(circle at 7% 91%, rgba(187, 240, 224, .55), transparent 36%),
@@ -56,14 +67,14 @@
 }
 
 .matter-hero-grid {
-  min-height: 650px;
-  padding-top: 108px;
-  padding-bottom: 88px;
+  min-height: 580px;
+  padding-top: 94px;
+  padding-bottom: 75px;
   display: grid;
-  grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
-  gap: 70px;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
 }
+.matter-hero-copy { max-width: 850px; }
 
 .matter-eyebrow, .matter-section-label span, .matter-card-top > span,
 .matter-unit-label, .matter-ask-total > span, .matter-milestone > span,
@@ -83,19 +94,6 @@
 .matter-hero-actions { margin-top: 36px; display: flex; align-items: center; flex-wrap: wrap; gap: 24px; }
 .matter-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 30px; min-height: 51px; padding: 0 20px; border-radius: 100px; color: #fff; background: var(--matter-purple); font-size: 13px; font-weight: 700; transition: transform .2s ease, background .2s ease; }
 .matter-button:hover { transform: translateY(-2px); background: #5330c1; }
-.matter-text-link { border-bottom: 1px solid currentColor; color: var(--matter-ink); font-size: 13px; font-weight: 650; }
-.matter-text-link:hover { color: var(--matter-purple); }
-
-.matter-hero-visual { margin: 0; padding: 12px; border: 1px solid rgba(255,255,255,.75); border-radius: 25px; background: rgba(255,255,255,.5); box-shadow: 0 35px 70px rgba(48, 25, 105, .12); transform: rotate(2deg); }
-.matter-preview { min-height: 370px; padding: 27px; border-radius: 15px; color: #fff; background: radial-gradient(circle at 85% 5%, #7854dc, transparent 35%), #251b49; display: flex; flex-direction: column; }
-.matter-preview-top { display: flex; justify-content: space-between; gap: 12px; color: #c8b7ff; font-size: 10px; font-weight: 800; letter-spacing: .14em; }
-.matter-preview-top span:first-child { color: #fff; font-size: 14px; letter-spacing: -.02em; }
-.matter-preview p { margin: 58px 0 25px; font-size: clamp(26px,3vw,39px); font-weight: 750; line-height: 1.09; letter-spacing: -.05em; }
-.matter-preview-options { margin-top: auto; display: grid; grid-template-columns: repeat(3,1fr); gap: 9px; }
-.matter-preview-options span { min-height: 94px; padding: 12px; border: 1px solid rgba(255,255,255,.32); border-radius: 13px; background: linear-gradient(150deg, rgba(255,255,255,.22), rgba(255,255,255,.06)); display: flex; align-items: end; color: #e8e0ff; font-size: 10px; font-weight: 750; letter-spacing: .05em; }
-.matter-preview-bottom { margin-top: 22px; color: #c8b7ff; font-size: 12px; }
-.matter-preview-bottom i { margin: 0 8px; color: #91e1ca; font-style: normal; }
-.matter-visual-caption { margin: 0; padding: 12px 5px 4px; color: var(--matter-muted); font-size: 11px; }
 .matter-hero-foot { min-height: 82px; padding: 21px 0; border-top: 1px solid rgba(76, 55, 126, .19); display: flex; justify-content: space-between; gap: 20px; }
 .matter-hero-foot > span { color: var(--matter-purple); font-size: 10px; font-weight: 800; letter-spacing: .1em; }
 .matter-hero-foot strong { display: block; margin-top: 7px; color: var(--matter-ink); font-size: 13px; font-weight: 650; letter-spacing: 0; }
@@ -185,7 +183,6 @@
 .matter-footer div div { display: flex; gap: 24px; color: var(--matter-ink); font-weight: 650; }
 
 @media (max-width: 980px) {
-  .matter-hero-grid { gap: 35px; }
   .matter-section { grid-template-columns: 145px minmax(0,1fr); gap: 35px; }
   .matter-process strong { font-size: 12px; }
   .matter-role-grid { grid-template-columns: 1fr; }
@@ -198,7 +195,12 @@
   .matter-nav { min-height: 62px; }
   .matter-nav-links { gap: 15px; font-size: 12px; }
   .matter-nav-links a:not(:last-child) { display: none; }
-  .matter-hero-grid { min-height: auto; padding-top: 68px; padding-bottom: 56px; grid-template-columns: minmax(0,1fr); gap: 50px; }
+  .matter-film { min-height: 0; padding: 24px 0 31px; }
+  .matter-film-meta { font-size: 9px; }
+  .matter-film-frame { margin-top: 14px; border-radius: 10px; }
+  .matter-film-tail { margin-top: 19px; align-items: start; flex-direction: column; gap: 15px; }
+  .matter-film-tail p { font-size: 22px; }
+  .matter-hero-grid { min-height: auto; padding-top: 68px; padding-bottom: 56px; grid-template-columns: minmax(0,1fr); }
   .matter-hero h1 { font-size: clamp(39px, 10vw, 53px); overflow-wrap: break-word; }
   .matter-lede, .matter-intro { font-size: 16px; }
   .matter-hero-visual { max-width: 540px; transform: none; }
@@ -220,6 +222,10 @@
   .matter-outcome-grid > div { min-height: 140px; }
   .matter-source { align-items: start; flex-direction: column; }
   .matter-footer > div { padding: 27px 0; align-items: start; flex-direction: column; }
+}
+
+@media (max-height: 800px) and (min-width: 721px) {
+  .matter-film-frame { max-width: 980px; }
 }
 
 @media (max-width: 420px) {
