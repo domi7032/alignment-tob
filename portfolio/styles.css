@@ -1327,3 +1327,28 @@ button { font: inherit; }
   .impact-grid article { grid-template-columns: 1fr; gap: 12px; }
   .impact-grid h3 { font-size: 22px; }
 }
+
+/* Featured case on the English portfolio homepage */
+.editorial-case-chip {
+  display: inline-flex;
+  margin-top: 28px;
+  padding: 12px 17px;
+  border: 1px solid #b6d3e4;
+  border-radius: 999px;
+  color: #1769aa;
+  background: #f7fbfd;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.editorial-case-chip:hover { background: #eaf5fb; color: #0e4b75; }
+.editorial-featured-project {
+  margin-bottom: 66px;
+  padding-bottom: 62px;
+  border-bottom: 1px solid var(--editorial-rule);
+}
+@media (max-width: 760px) {
+  .editorial-case-chip { margin-top: 26px; font-size: 12px; }
+  .editorial-featured-project { margin-bottom: 50px; padding-bottom: 48px; }
+}
